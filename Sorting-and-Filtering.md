@@ -1,22 +1,27 @@
-# Channel Management
+# Sorting and Filtering
 
-Right-click a channel card or click its three-dot menu. You can also manage channels from **Settings > Channels**.
+Use the sort dropdown in the popup for quick changes, or **Settings > Sorting** for primary and secondary sorting.
 
-| Action | Effect |
+| Sort option | Result |
 | --- | --- |
-| Pin / Favorite | Prioritize or bookmark a creator. |
-| Enable notifications | Add an individual desktop alert rule. |
-| Enable auto-open | Select the channel for automatic opening. |
-| Mute all alerts for channel | Suppress desktop alerts for this creator, even when broader rules match. |
-| Hide channel | Remove the creator from ordinary lists, alerts and auto-open. |
-| Nickname | Use a custom display name inside Vespar. |
-| Note | Keep private channel-specific information. |
+| Most / Fewest viewers | Order live channels by audience size. |
+| Name A–Z / Z–A | Alphabetical order using nicknames when set. |
+| Longest / Shortest live | Order by broadcast duration. |
+| Game A–Z / Z–A | Alphabetical category order. |
+| Popular games | Categories with more live followed channels first. |
+| Newest / Oldest follow | Order by follow date. |
+| Language | Order by stream language. |
+| Manual | Use your saved channel order. |
 
-To recover a hidden channel, open **Settings > Channels > Hidden only**, find it and choose **Unhide channel**. To restore alerts, choose **Unmute channel**.
+**Then by** breaks ties in the primary sort. Priority pins and favorites can override ordinary sorting. Groups may use their own primary sort.
 
-Use manual sorting and reorder controls to arrange channels where supported. Group membership can be managed through the group editor.
+## Search and filters
 
-These changes are local to Vespar. Hiding, muting, nicknaming and removing favorites do not unfollow or block a creator on Twitch. Muting alerts is not the same as disabling auto-open.
+Type into search to match names, logins, nicknames, games, stream titles or group names. Open **Filter & sort** to filter by game, language, pinned channels or favorites. Status (Live/Offline) is available outside the Live tab. Game and language choices are drawn from visible live channels.
+
+Click **Apply** to use filters and **Clear filters** to remove them. Clear search separately if needed.
+
+Example: choose Game A–Z, then Most viewers to group channels by category and rank streams within each category (subject to priority settings).
 
 ---
 
